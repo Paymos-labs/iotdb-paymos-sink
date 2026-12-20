@@ -1,0 +1,9 @@
+include LICENSE
+include README.md
+include CHANGELOG.md
+include SECURITY.md
+include pyproject.toml
+include .gitattributes
+include src/iotdb_paymos_sink/py.typed
+include tests/fixtures/contract.json
+recursive-include tests *.py

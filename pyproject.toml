@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iotdb-paymos-sink"
+version = "1.0.0"
+description = "Zero-dependency Python 3.10+ Apache IoTDB 1.3+/2.0+ time-series telemetry sink and hardened webhook receiver for Paymos Merchant API v1"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Paymos Labs", email = "support@paymos.io" },
+]
+keywords = [
+  "apache-iotdb",
+  "iotdb",
+  "timeseries",
+  "telemetry",
+  "sink",
+  "paymos",
+  "payments",
+  "crypto",
+  "stablecoins",
+  "usdt",
+  "usdc",
+  "xaut",
+  "webhooks",
+  "hmac",
+  "rfc9457",
+  "ssrf",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Database",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+iotdb = [
+  "apache-iotdb>=1.3",
+]
+dev = [
+  "pytest>=8.0.0",
+  "pyflakes>=3.2.0",
+  "build>=1.2.1",
+  "twine>=6.1.0",
+]
+
+[project.scripts]
+iotdb-paymos-sink = "iotdb_paymos_sink.cli:main"
+
+[project.urls]
+Homepage = "https://paymos.io"
+Documentation = "https://paymos.io/docs/overview"
+Repository = "https://github.com/Paymos-labs/iotdb-paymos-sink"
+Issues = "https://github.com/Paymos-labs/iotdb-paymos-sink/issues"
+Changelog = "https://github.com/Paymos-labs/iotdb-paymos-sink/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+iotdb_paymos_sink = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
