@@ -1,0 +1,6 @@
+{
+  "source_repository": "Paymos-labs/paymos",
+  "source_path": "plugins/iotdb-paymos-sink",
+  "source_commit": "62c8c7799000c2b6ff1bff91d8a5d648f932a1ed",
+  "version": "1.0.1"
+}

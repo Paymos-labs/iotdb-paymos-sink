@@ -2,6 +2,12 @@
 
 All notable changes to `iotdb-paymos-sink` are documented in this file.
 
+## [Unreleased]
+
+## [1.0.1] - 2027-01-01
+
+- fix(plugins): normalize LF contract SHA-256 across 38 plugins and dynamic POM JAR versions in 8 Java CIs
+
 ## [1.0.0] - 2026-12-20
 
 ### Added
